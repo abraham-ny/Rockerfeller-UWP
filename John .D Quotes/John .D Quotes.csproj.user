@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugEngines>
+    </DebugEngines>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AppIconSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</AppIconSource>
+    <SplashScreenSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</SplashScreenSource>
+    <BadgeLogoSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</BadgeLogoSource>
+    <PackageLogoSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</PackageLogoSource>
+    <Source>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</Source>
+    <SmallTileSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</SmallTileSource>
+    <MediumTileSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</MediumTileSource>
+    <WideTileSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</WideTileSource>
+    <LargeTileSource>C:\Users\Abummoja\Desktop\John D Quotes res\app ic.jpg</LargeTileSource>
+  </PropertyGroup>
+</Project>
